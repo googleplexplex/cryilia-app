@@ -282,6 +282,13 @@
     color: #9ca3af;
 }
 
+/* iOS превращает ИНН/ОГРН в синие tel-ссылки — держим их в цвете футера */
+.footer__bottom a,
+.footer a[x-apple-data-detectors] {
+    color: inherit !important;
+    text-decoration: none !important;
+}
+
 /* Responsive Design */
 @media (max-width: 1024px) {
     .contacts__columns {
