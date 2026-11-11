@@ -169,13 +169,10 @@
     }
 }
 
-/* 5. Скрываем "Специалисты", "Статьи" и показываем кнопку записи */
+/* 5. Скрываем "Специалисты" и показываем кнопку записи.
+      "Статьи" на телефонах не прячем — она исчезает последней */
 @media (max-width: 505px) {
     .nav__link[href="/specialists"] {
-        display: none;
-    }
-
-    .nav__link[href="/articles"] {
         display: none;
     }
 
@@ -210,6 +207,35 @@
 
     .nav__link {
         font-size: 0.85rem;
+    }
+
+    .header__auth {
+        margin-left: 1rem;
+    }
+}
+
+/* 5a. Узкие телефоны: в строку "Статьи" не влезает — выносим меню
+       отдельной полосой под логотипом, а страницу сдвигаем на её высоту */
+@media (max-width: 479px) {
+    .header__content {
+        flex-wrap: wrap;
+    }
+
+    .nav {
+        order: 3;
+        flex-basis: 100%;
+        justify-content: center;
+        margin-top: 0.6rem;
+        padding-top: 0.45rem;
+        border-top: 1px solid rgba(45, 69, 45, 0.1);
+    }
+
+    .header__auth {
+        margin-left: 0.75rem;
+    }
+
+    body {
+        padding-top: 2.5rem;
     }
 }
 
@@ -273,6 +299,7 @@
     .nav {
         justify-content: center;
         gap: 0.75rem;
+        align-self: stretch;
     }
 
     .logo__image {

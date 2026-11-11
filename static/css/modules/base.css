@@ -42,6 +42,13 @@ html {
     }
 }
 
+/* На узких телефонах в шапке есть вторая строка с "Статьи" */
+@media (max-width: 479px) {
+    html {
+        scroll-padding-top: 150px;
+    }
+}
+
 body::-webkit-scrollbar {
     width: 0px;
     background: transparent;
