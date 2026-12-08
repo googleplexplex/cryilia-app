@@ -637,7 +637,7 @@ function calculateExperience(startYear, startDate) {
     }
 
     return {
-        total: totalYears + ' ' + getYearSuffix(totalYears),
+        total: totalYears < 1 ? 'менее года' : totalYears + ' ' + getYearSuffix(totalYears),
         clinic: clinicExperienceText
     };
 }
